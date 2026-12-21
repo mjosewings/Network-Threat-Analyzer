@@ -51,6 +51,7 @@ Key objectives include:
 - **Socket Programming** – Low-level network communication and packet handling.
 - **Pytest** – Automated testing and validation.
 - **Git & GitHub** – Version control and project management.
+- **Wireshark** - GUI-based packet inspection
 
 ## Learning Outcomes
 
