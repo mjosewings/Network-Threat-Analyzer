@@ -83,6 +83,39 @@ The application is designed around several modular components:
 5. **Logging and Storage System:** Maintains structured security events, packet metadata, and application logs.
 6. **Monitoring Dashboard:** Provides a centralized interface for reviewing network activity, traffic statistics, and security alerts.
 
+
+
+``` mermaid
+flowchart TB
+    A["Network Traffic"] --> B["Packet Capture Engine"]
+    P["PCAP File Input"] --> B
+
+    B --> C["Packet Analysis Engine"]
+    C --> D["Protocol Analyzer"]
+
+    D --> E["Threat Detection Engine"]
+
+    E --> F["Alert Manager"]
+    E --> G["Packet & Event Logger"]
+
+    F --> H["Security Alerts"]
+    G --> I[("SQLite Database")]
+    B --> J["PCAP Storage"]
+
+    I --> K["FastAPI Backend"]
+    H --> K
+    J --> K
+
+    K --> L["Monitoring Dashboard"]
+    L --> M["Traffic Statistics"]
+    L --> N["Threat Alerts"]
+    L --> O["Packet Details"]
+    L --> Q["Historical Reports"]
+
+    R["Configuration & Detection Rules"] --> E
+
+```
+
 ## Learning Outcomes
 
 Through this project, I aim to develop a stronger understanding of:
